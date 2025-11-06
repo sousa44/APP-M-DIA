@@ -1,0 +1,92 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+/* Conteudo-principal */
+
+#resultadoMedia {
+    width: 50px;
+    font-size: 30px;
+
+}
+
+#resultadoMedia::placeholder {
+    font-size: 40px;
+}
+
+
+.mediaNecessaria {
+    width: 50%;
+    margin-top: 150px;
+    margin-left: 20px;
+
+}
+
+#resultado {
+    background-color: white;
+}
+
+#conteudo-principal {
+    background-color: #E6E6FA;
+}
+
+#dicas{
+    border-left: 20px solid rgb(202, 202, 218);
+    padding: 10px;
+}
+
+#lista-dicasDeEstudo{
+    list-style: none;
+}
+
+/* Conteudo calculo*/
+
+#conteudo-calculo{
+    
+    padding: 20px;
+     background-color: #E6E6FA;
+
+}
+
+.caixa-calculo {
+    background-color: #F0F8FF ;
+    border-radius: 30px;
+}
+
+
+
+
+/* média queries */
+/* Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+    #resultadoMedia {
+
+        margin-top: 10px;
+
+    }
+
+    .text-media{
+        display: inline;
+
+    }
+
+
+  
+
+}
+
+/* Small devices (landscape phones, less than 768px)*/
+@media (max-width: 767.98px) {
+    #resultadoMedia {
+
+        margin-top: 10px;
+
+    }
+}
+
+/* Medium devices (tablets, less than 992px)*/
+@media (max-width: 991.98px) {}
+
+/* Large devices (desktops, less than 1200px)*/
+@media (max-width: 1199.98px) {}

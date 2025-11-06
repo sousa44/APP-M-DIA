@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+    <!-- bootsrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+
+    <!-- estilo CSS-->
+    <link rel="stylesheet" href="estilo.css">
+
+    <!-- titulo-->
+
+    <title>App média</title>
+
+    <!-- icone-->
+     <link rel="shortcut icon" href="graduacao.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header> <!-- header-->
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <a class="navbar-brand text-uppercase display-4" href="#">App Média</a>
+
+            <!-- Botão do menu mobile -->
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Itens da Navbar -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#">Início <span class="sr-only">(atual)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+
+
+    </header> <!-- header-->
+
+
+
+    <main>
+
+
+        <div id="conteudo-principal" class="mt-5 p-5"> <!-- conteudo-principal-->
+
+            <div class="container"> <!-- container-->
+                <div class="row"> <!-- row-->
+
+                    <div class="col-md-6 bg-light p-5"> <!-- notas-->
+
+                        <img src="graduacao.png" width="100px" alt="icone-graduacao">
+
+                        <h3 class=" mt-3 text-uppercase font-weight-bold">Calcule sua média</h3>
+
+                        <p class="text-secondary">Digite suas notas abaixo </p>
+                        <img src="seta-para-baixo.png" width="30px" alt="icone-seta-para-baixo">
+                        <span>Separador ( , )</span>
+
+
+
+                        <div class="input-group mt-3"> <!-- input-group-->
+
+                            <input type="text" name="notes" id="notas" class="form-control">
+
+
+
+                        </div> <!-- input-group-->
+
+                        <p class="text-center" id="revisaoNota">teste</p>
+
+
+                        <div class="text-center mt-5">
+
+                            <button class="btn btn-dark w-50 p-2 " onclick="passarNotas()">Calcular</button>
+
+                        </div>
+
+
+
+
+
+
+                    </div> <!-- notas-->
+
+
+                    <div class="col-md-6 text-center p-5" id="resultado"> <!-- resultado-->
+
+
+                        <div class="input-group"> <!-- input-group-->
+
+                            <input type="text" id="resultadoMedia" disabled placeholder="00"
+                                class="text-center form-control text-secondary  w-50 p-5">
+
+                        </div> <!-- input-group-->
+
+
+
+
+
+
+
+                        <div class="input-group mediaNecessaria">
+
+
+
+
+
+                            <input type="text" id="mediaNecessaria" placeholder="00"
+                                class="text-center p-3  form-control text-secondary ">
+
+                            <p class="ml-4 font-weight-bold text-media">Média necessaria</p>
+
+                        </div>
+
+
+
+                    </div> <!-- resultado-->
+
+                </div> <!-- row-->
+
+
+            </div> <!-- container-->
+
+
+        </div> <!-- conteudo-principal-->
+
+    </main> <!-- main-->
+
+
+    <section class="mt-5" id="conteudo-calculo">
+
+
+        <div class="container caixa-calculo  p-3"> <!-- container-->
+
+            <h3 class="text-center text-uppercase">Como Calcular média escolar simples</h3>
+
+            <div class="col-md-12 text-center">
+
+                <p> <span class="font-weight-bold"> A média comum de notas </span> é o cálculo que mostra o desempenho
+                    geral de um aluno em um conjunto de
+                    avaliações.
+                    Para obtê-la, somamos todas as notas e dividimos o total pela quantidade de avaliações.
+
+                    Por exemplo:
+                    Se um aluno tirou 7, 8 e 9, a média será (7 + 8 + 9) ÷ 3 = 8.
+
+                    Esse valor indica se o aluno alcançou o desempenho esperado — quanto maior a média, melhor o
+                    resultado.</p>
+
+
+
+                <div class="text-left caixaTexto mt-5">
+
+                    <h5>Exemplo: <span class="font-weight-bold">Média simples</span></h5>
+
+
+                    <ul id="listaExemplo">
+
+                        <p>1. <span class="font-weight-bold"> Digite sua notas </span> no campo indicado. </p>
+
+                        <li>
+                            Use virgula(,) para separar cada nota.
+                            Exemplo: 7, 8.5, 9.
+
+                        </li>
+
+
+                        <p>2. <span class="font-weight-bold"> Verifique o separador </span> </p>
+
+
+                        <li>
+                            o sistema reconhece notas <br>
+                            separadas por vírgulas,conforme mostrado no texto "Separador (, )".
+
+                        </li>
+
+
+                        <p>3. <span class="font-weight-bold"> Clique no botão calcular </span> </p>
+
+                        <li>
+                            O sistema somará todas as notas digitadas.
+
+                        </li>
+
+
+                        <p>4. <span class="font-weight-bold"> Veja o resultado da média </span> </p>
+
+                        <li>
+                            O valor aparecerá automaticamente no painel à direita,no campo grande ciza.
+                        </li>
+
+
+                        <p>5. <span class="font-weight-bold"> Preencha a média necessária </span> </p>
+
+                        <li>
+                            Você pode informar qual é a média mínima exigida (por exemplo 7) para comparar com o
+                            resultado obtido.
+
+                        </li>
+
+                        <p>6. <span class="font-weight-bold"> Analise o resultado </span> </p>
+
+                        <li>
+                            Se a média calculada for maior ou igual a à média necessária, o aluno está aprovado;<br>
+                            caso contrário, precisa melhorar as notas.
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+
+
+            <div id="dicas" class="mt-5">
+
+                <h5 class="font-weight-bold text-uppercase">Passos para melhorar suas notas</h5>
+
+                <ul id="lista-dicasDeEstudo">
+
+                    <p>1. <span class="font-weight-bold">Organize seus estudos</span></p>
+                    <li>
+                        Crie um cronograma e separe um tempo fixo por dia para revisar o conteúdo.
+
+
+                    </li>
+
+                    <p>2. <span class="font-weight-bold">Entenda o conteúdo</span></p>
+                    <li>
+                        não decore; procure compreender o que está aprendendo e tire dúvidas <br>
+                        com o professor ou colegas.
+
+
+                    </li>
+
+
+                    <p>3. <span class="font-weight-bold">Pratique sempre</span></p>
+                    <li>
+                        Faça exercicios, simulados e resumos para fixar melhor o que estudou.
+
+
+                    </li>
+
+
+
+
+                    <p>4. <span class="font-weight-bold">Revise com frequência</span></p>
+                    <li>
+                        Releia suas anotações e resuma os principais pontos antes das provas.
+
+                    </li>
+
+
+                    <p>5. <span class="font-weight-bold">Cuide de você</span></p>
+                    <li>
+                        Durma bem, alimente-se direito e faça pausas; o descanso melhora a concentração<br>
+
+                        e o aprendizado.
+
+                    </li>
+
+                </ul>
+
+
+            </div>
+
+        </div> <!-- container-->
+
+
+
+
+
+
+
+
+    </section>
+
+
+
+    <!-- script-->
+
+    <script src="logica.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
